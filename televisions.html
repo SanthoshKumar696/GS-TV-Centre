@@ -1,7 +1,7 @@
 ﻿<!-- GS TV Center — Television Collections -->
 <!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Television Collections — GS TV Center</title>
   <meta name="description" content="Browse Smart TVs, Android TVs, Google TVs, 4K UHD, QLED &amp; OLED televisions by screen size (32 to 85 inches) and brand at GS TV Center.">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
@@ -136,15 +136,50 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         animation-duration: 0.01ms !important;
       }
     }
+
+    html {
+      scroll-padding-top: 5.5rem;
+    }
+    body {
+      overflow-wrap: break-word;
+    }
+    img, video {
+      max-inline-size: 100%;
+    }
+    :where(a, code) {
+      overflow-wrap: anywhere;
+    }
+    h1, h2, h3 {
+      text-wrap: balance;
+    }
+    p, li {
+      text-wrap: pretty;
+    }
+    dialog:modal {
+      overscroll-behavior: contain;
+    }
+    dialog::backdrop {
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+    @media (pointer: coarse) {
+      :where(button, select, textarea, input:not([type="checkbox"], [type="radio"]), [role="button"], nav a) {
+        min-block-size: 44px;
+      }
+      :where([role="button"], nav a) {
+        display: inline-flex;
+        align-items: center;
+      }
+    }
   </style>
 </head>
 <body class="bg-surface text-on-surface font-body antialiased selection:bg-cyan-highlight selection:text-on-cyan-highlight">
-  <div class="min-h-[1024px] flex flex-col bg-surface-container-lowest" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[100dvh] flex flex-col bg-surface-container-lowest" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
     <!-- Top Glassmorphic Navigation (Shell Parity) -->
-    <header class="sticky top-0 z-40 w-full bg-surface/85 backdrop-blur-xl border-b border-outline-variant/60">
-      <div class="max-w-7xl mx-auto px-md lg:px-xl h-20 flex items-center justify-between gap-md">
-        <a href="index.html" class="flex items-center gap-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-highlight rounded-md">
+    <header class="sticky top-0 z-40 w-full bg-surface/85 backdrop-blur-xl border-b border-outline-variant/60 pt-[env(safe-area-inset-top)]">
+      <div class="max-w-7xl mx-auto px-md lg:px-xl min-h-[4.5rem] sm:min-h-[5rem] py-xs flex items-center justify-between gap-md">
+        <a href="index.html" class="min-w-0 flex items-center gap-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-highlight rounded-md">
           <div class="w-10 h-10 rounded-md bg-tertiary-container/30 border border-primary/40 flex items-center justify-center text-cyan-highlight">
             <span class="material-symbols-outlined text-[24px]" aria-hidden="true">tv</span>
           </div>
@@ -169,7 +204,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
             <span data-design-text-token="label-lg">Get Best Price</span>
           </a>
-          <button type="button" id="mobile-menu-open" aria-label="Open navigation menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high text-on-surface border border-outline-variant hover:border-primary">
+          <button type="button" id="mobile-menu-open" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden shrink-0 inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-high text-on-surface border border-outline-variant hover:border-primary">
             <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
           </button>
         </div>
@@ -328,7 +363,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </button>
         </div>
       </div>
-      <div class="max-w-7xl mx-auto px-md lg:px-xl pt-lg mt-lg border-t border-outline-variant/40 flex flex-col sm:flex-row items-center justify-between gap-sm font-body text-body-sm text-on-surface-variant">
+      <div class="max-w-7xl mx-auto px-md lg:px-xl pt-lg mt-lg border-t border-outline-variant/40 flex flex-col sm:flex-row items-center justify-between gap-sm text-center sm:text-left font-body text-body-sm text-on-surface-variant">
         <p>© 2026 GS TV Center. All rights reserved.</p>
         <p>Sample pricing and offers subject to showroom confirmation.</p>
       </div>
@@ -336,13 +371,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
   <!-- PRODUCT DETAILS MODAL -->
-  <dialog id="tv-details-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-tv-title" class="rounded-xl bg-surface-container-high/95 backdrop-blur-xl text-on-surface border border-outline-variant p-lg lg:p-xl max-w-4xl w-full shadow-2xl backdrop:bg-scrim/80">
+  <dialog id="tv-details-modal" closedby="any" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-tv-title" class="rounded-xl bg-surface-container-high/95 backdrop-blur-xl text-on-surface border border-outline-variant p-md sm:p-lg lg:p-xl m-auto w-[calc(100dvw-1.5rem)] sm:w-[min(56rem,calc(100dvw-3rem))] max-w-4xl max-h-[90dvh] overflow-y-auto overscroll-contain shadow-2xl backdrop:bg-scrim/80">
     <header class="flex items-start justify-between gap-md pb-md border-b border-outline-variant/60">
       <div class="flex flex-col gap-xs">
         <span id="modal-tv-brand" class="font-label text-label-sm text-cyan-highlight uppercase tracking-wider">BRAND</span>
         <h2 id="modal-tv-title" class="font-headline text-headline-md text-on-surface">Television Model</h2>
       </div>
-      <button type="button" id="close-tv-modal" aria-label="Close product details" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:border-primary">
+      <button type="button" id="close-tv-modal" autofocus aria-label="Close product details" class="shrink-0 inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:border-primary">
         <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
       </button>
     </header>
@@ -351,12 +386,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- Populated by JS -->
     </div>
 
-    <footer class="flex flex-wrap items-center justify-between gap-sm pt-md border-t border-outline-variant/60">
-      <a href="tel:+919800000000" class="inline-flex items-center gap-xs px-lg py-sm rounded-md bg-surface-container text-on-surface border border-outline-variant font-label text-label-lg hover:border-primary">
+    <footer class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-sm pt-md border-t border-outline-variant/60">
+      <a href="tel:+919800000000" class="inline-flex items-center justify-center gap-xs px-lg py-sm rounded-md bg-surface-container text-on-surface border border-outline-variant font-label text-label-lg hover:border-primary">
         <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
         <span>Call Now</span>
       </a>
-      <button type="button" id="modal-whatsapp-btn" class="inline-flex items-center gap-xs px-lg py-sm rounded-md bg-cyan-highlight text-on-cyan-highlight font-label text-label-lg hover:bg-primary">
+      <button type="button" id="modal-whatsapp-btn" class="inline-flex items-center justify-center gap-xs px-lg py-sm rounded-md bg-cyan-highlight text-on-cyan-highlight font-label text-label-lg hover:bg-primary">
         <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
         <span>WhatsApp for Best Price</span>
       </button>
@@ -364,21 +399,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </dialog>
 
   <!-- MOBILE NAV DRAWER -->
-  <dialog id="mobile-nav-drawer" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="mobile-drawer-title" class="rounded-l-xl bg-surface-container-high/95 backdrop-blur-xl text-on-surface border-l border-outline-variant p-lg w-80 max-w-full ml-auto h-full backdrop:bg-scrim/75">
+  <dialog id="mobile-nav-drawer" closedby="any" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="mobile-drawer-title" class="rounded-l-xl bg-surface-container-high/95 backdrop-blur-xl text-on-surface border-l border-outline-variant p-lg pb-[max(1.5rem,env(safe-area-inset-bottom))] m-0 ml-auto w-[min(20rem,85dvw)] max-w-none max-h-none h-[100dvh] overflow-y-auto overscroll-contain backdrop:bg-scrim/75">
     <header class="flex items-center justify-between pb-md border-b border-outline-variant/60">
       <h2 id="mobile-drawer-title" class="font-title text-title-lg text-on-surface">GS TV Center</h2>
-      <button type="button" id="mobile-menu-close" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container text-on-surface border border-outline-variant">
+      <button type="button" id="mobile-menu-close" autofocus aria-label="Close navigation menu" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:border-primary">
         <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
       </button>
     </header>
     <nav class="py-lg flex flex-col gap-md font-label text-label-lg">
-      <a href="index.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">Home</a>
-      <a href="offers.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">Special Offers</a>
-      <a href="#catalog-top" class="mobile-nav-link text-cyan-highlight">TV Collections</a>
-      <a href="tv-series.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">TV Series</a>
-      <a href="tv-service.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">TV Service &amp; Repair</a>
-      <a href="about.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">About Us</a>
-      <a href="contact.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">Contact</a>
+      <a href="index.html" class="mobile-nav-link min-h-[44px] flex items-center text-on-surface hover:text-cyan-highlight">Home</a>
+      <a href="offers.html" class="mobile-nav-link min-h-[44px] flex items-center text-on-surface hover:text-cyan-highlight">Special Offers</a>
+      <a href="#catalog-top" class="mobile-nav-link min-h-[44px] flex items-center text-cyan-highlight">TV Collections</a>
+      <a href="tv-series.html" class="mobile-nav-link min-h-[44px] flex items-center text-on-surface hover:text-cyan-highlight">TV Series</a>
+      <a href="tv-service.html" class="mobile-nav-link min-h-[44px] flex items-center text-on-surface hover:text-cyan-highlight">TV Service &amp; Repair</a>
+      <a href="about.html" class="mobile-nav-link min-h-[44px] flex items-center text-on-surface hover:text-cyan-highlight">About Us</a>
+      <a href="contact.html" class="mobile-nav-link min-h-[44px] flex items-center text-on-surface hover:text-cyan-highlight">Contact</a>
+      <a href="contact.html" data-drawer-cta="drawer-cta-added" class="mobile-nav-link mt-sm inline-flex items-center justify-center gap-sm px-md py-sm rounded-md bg-cyan-highlight text-on-cyan-highlight font-label text-label-lg hover:bg-primary">Get Best Price</a>
     </nav>
   </dialog>
 
@@ -850,7 +886,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
           </div>
 
-          <footer class="p-lg pt-0 flex items-center gap-sm">
+          <footer class="p-lg pt-0 flex flex-col min-[360px]:flex-row items-stretch min-[360px]:items-center gap-sm">
             <button
               type="button"
               onclick="openProductModal('${tv.id}')"
@@ -895,7 +931,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
         </div>
         <div class="md:col-span-7 flex flex-col gap-md">
-          <div class="grid grid-cols-2 gap-sm font-body text-body-sm">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-sm font-body text-body-sm">
             <div class="rounded-md bg-surface-container p-sm border border-outline-variant/50">
               <span class="text-on-surface-variant block">Screen Size</span>
               <span class="font-mono text-on-surface">${tv.size}-Inch</span>
@@ -991,4 +1027,36 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </script>
 
 
+<script>
+    // Responsive Modal & Drawer Backdrop Light-Dismiss Fallback + ARIA Sync
+    (function () {
+      const mobileBtn = document.getElementById("mobile-menu-open");
+      const mobileDrawerEl = document.getElementById("mobile-nav-drawer");
+      if (mobileBtn && mobileDrawerEl) {
+        mobileBtn.setAttribute("aria-expanded", "false");
+        mobileBtn.setAttribute("aria-controls", "mobile-nav-drawer");
+        const syncExpanded = () => {
+          mobileBtn.setAttribute("aria-expanded", String(mobileDrawerEl.open));
+        };
+        const obs = new MutationObserver(syncExpanded);
+        obs.observe(mobileDrawerEl, { attributes: true, attributeFilter: ["open"] });
+        mobileDrawerEl.addEventListener("close", syncExpanded);
+      }
+      if (!("closedBy" in HTMLDialogElement.prototype)) {
+        const isOutside = (e, dialog) => {
+          const r = dialog.getBoundingClientRect();
+          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        };
+        for (const dlg of document.querySelectorAll('dialog[closedby="any"]')) {
+          let pressedOutside = false;
+          dlg.addEventListener("pointerdown", (e) => {
+            pressedOutside = isOutside(e, dlg);
+          });
+          dlg.addEventListener("pointerup", (e) => {
+            if (pressedOutside && isOutside(e, dlg)) dlg.close();
+          });
+        }
+      }
+    })();
+  </script>
 </body></html>
