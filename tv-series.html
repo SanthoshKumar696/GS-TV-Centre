@@ -1,0 +1,880 @@
+<!-- GS TV Center — TV Series -->
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TV Series — GS TV Center</title>
+  <meta name="description" content="Built under the GS TV Center name across HD Ready, Full HD, 4K UHD, QLED, and OLED displays. Click any series to filter our collection.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#005770',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#007190',
+        'on-primary-container': '#CAEDFF',
+        'secondary': '#545E78',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#D5DFFE',
+        'on-secondary-container': '#58627C',
+        'tertiary': '#005487',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#006DAD',
+        'on-tertiary-container': '#DAEAFF',
+        'cyan-highlight': '#006875',
+        'on-cyan-highlight': '#FFFFFF',
+        'cyan-highlight-container': '#9CF0FF',
+        'on-cyan-highlight-container': '#001F24',
+        'background': '#FAF8FF',
+        'on-background': '#151B2B',
+        'surface': '#FAF8FF',
+        'surface-dim': '#D4D9EF',
+        'surface-bright': '#FAF8FF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F2F3FF',
+        'surface-container': '#EAEDFF',
+        'surface-container-high': '#E2E7FD',
+        'surface-container-highest': '#DDE2F8',
+        'on-surface': '#151B2B',
+        'surface-variant': '#DAE4EA',
+        'on-surface-variant': '#3F484D',
+        'outline': '#6F787E',
+        'outline-variant': '#BEC8CE',
+        'inverse-surface': '#2A3040',
+        'inverse-on-surface': '#EEF0FF',
+        'inverse-primary': '#80D1F3',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'warning': '#855300',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDDB8',
+        'on-warning-container': '#2A1700',
+        'success': '#006C49',
+        'on-success': '#FFFFFF',
+        'success-container': '#6FFBBE',
+        'on-success-container': '#002113',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        'section': '80px',
+      },
+      fontFamily: {
+        'display': ['"Exo 2"', 'sans-serif'],
+        'headline': ['"Exo 2"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '240ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-cyan-highlight selection:text-on-cyan-highlight">
+  <div class="min-h-[1024px] flex flex-col bg-surface-container-lowest" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Glassmorphic Navigation (Shell Parity) -->
+    <header class="sticky top-0 z-40 w-full bg-surface/85 backdrop-blur-xl border-b border-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-md lg:px-xl h-20 flex items-center justify-between gap-md">
+        <a href="index.html" class="flex items-center gap-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-highlight rounded-md">
+          <div class="w-10 h-10 rounded-md bg-tertiary-container/30 border border-primary/40 flex items-center justify-center text-cyan-highlight">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">tv</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-on-surface leading-tight" data-design-text-token="title-lg">GS TV Center</span>
+            <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">Sales &amp; Service Showroom</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-lg">
+          <a href="index.html" class="font-label text-label-lg text-on-surface-variant hover:text-cyan-highlight transition-colors duration-state-change">Home</a>
+          <a href="offers.html" class="font-label text-label-lg text-on-surface-variant hover:text-cyan-highlight transition-colors duration-state-change">Offers</a>
+          <a href="televisions.html" class="font-label text-label-lg text-on-surface-variant hover:text-cyan-highlight transition-colors duration-state-change">Televisions</a>
+          <a href="#series-top" aria-current="page" class="font-label text-label-lg text-cyan-highlight transition-colors duration-state-change">TV Series</a>
+          <a href="tv-service.html" class="font-label text-label-lg text-on-surface-variant hover:text-cyan-highlight transition-colors duration-state-change">TV Service</a>
+          <a href="about.html" class="font-label text-label-lg text-on-surface-variant hover:text-cyan-highlight transition-colors duration-state-change">About</a>
+          <a href="contact.html" class="font-label text-label-lg text-on-surface-variant hover:text-cyan-highlight transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-sm">
+          <a href="contact.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-sm px-md py-sm rounded-md bg-cyan-highlight text-on-cyan-highlight font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-primary hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-highlight">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Get Best Price</span>
+          </a>
+          <button type="button" id="mobile-menu-open" aria-label="Open navigation menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high text-on-surface border border-outline-variant hover:border-primary">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="series-top" class="flex-1">
+
+      <!-- Page Header Banner -->
+      <section class="bg-surface py-xl lg:py-2xl border-b border-outline-variant/40">
+        <div class="max-w-7xl mx-auto px-md lg:px-xl flex flex-col gap-md">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-xs font-label text-label-sm text-on-surface-variant">
+            <a href="index.html" class="hover:text-cyan-highlight">Home</a>
+            <span aria-hidden="true">/</span>
+            <span class="text-cyan-highlight">TV Series</span>
+          </nav>
+
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-lg">
+            <div class="flex flex-col gap-sm max-w-2xl">
+              <span class="font-label text-label-sm text-cyan-highlight uppercase tracking-wider" data-design-text-token="label-sm">GS TV Center Original Brand</span>
+              <h1 class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+                Explore GS TV Center Television Series
+              </h1>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Built under the GS TV Center name across HD Ready, Full HD, 4K UHD, QLED, and OLED displays. Click any series to filter our collection.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-sm">
+              <span class="px-md py-xs rounded-full bg-surface-container border border-outline-variant font-mono text-label-sm text-cyan-highlight tabular-nums">5 Series</span>
+              <span class="px-md py-xs rounded-full bg-surface-container border border-outline-variant font-mono text-label-sm text-on-surface tabular-nums">32&#34; – 85&#34; Sizes</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GS TV Center Own-Brand Series Selector & Models -->
+      <section class="py-xl lg:py-2xl bg-surface-container-lowest border-b border-outline-variant/40">
+        <div class="max-w-7xl mx-auto px-md lg:px-xl flex flex-col gap-xl">
+
+          <div id="brand-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-md">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Active Count & Reset -->
+          <div class="flex items-center justify-between gap-md">
+            <p id="catalog-count" class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">Showing 16 television models</p>
+            <button type="button" id="reset-filters-btn" class="inline-flex items-center gap-xs font-label text-label-lg text-primary hover:text-cyan-highlight hidden">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">restart_alt</span>
+              <span>All GS TV Series</span>
+            </button>
+          </div>
+
+          <!-- Product Grid -->
+          <div id="tv-catalog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg items-stretch">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Showroom Assistance Banner -->
+      <section class="py-2xl bg-surface border-b border-outline-variant/40">
+        <div class="max-w-7xl mx-auto px-md lg:px-xl">
+          <div class="rounded-xl bg-surface-container/90 backdrop-blur-md border border-primary/40 p-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-lg">
+            <div class="flex flex-col gap-xs max-w-2xl">
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Need help choosing the right screen size for your room?</h2>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Message GS TV Center on WhatsApp with your viewing distance and budget for today&#39;s showroom price and eligible DTH or installation offers.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-sm">
+              <a href="televisions.html" class="inline-flex items-center gap-sm px-lg py-md rounded-md bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-lg hover:border-primary transition-colors duration-state-change">
+                <span>Browse All TVs</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+              <button type="button" onclick="openWhatsAppEnquiry(&#39;GS TV Series Recommendation&#39;)" class="inline-flex items-center gap-sm px-lg py-md rounded-md bg-cyan-highlight text-on-cyan-highlight font-label text-label-lg hover:bg-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                <span>Ask on WhatsApp</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer class="bg-surface-container-lowest/95 backdrop-blur-xl border-t border-outline-variant/60 py-xl">
+      <div class="max-w-7xl mx-auto px-md lg:px-xl grid grid-cols-1 md:grid-cols-12 gap-xl">
+        <div class="md:col-span-5 flex flex-col gap-sm">
+          <div class="flex items-center gap-sm">
+            <span class="material-symbols-outlined text-cyan-highlight text-[24px]" aria-hidden="true">tv</span>
+            <span class="font-headline text-title-lg text-on-surface">GS TV Center</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant max-w-sm">
+            Premium television sales, exclusive showroom offers, and multi-brand TV repair and installation support.
+          </p>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-sm">
+          <p class="font-label text-label-lg text-on-surface">Quick Navigation</p>
+          <div class="grid grid-cols-2 gap-xs font-body text-body-sm text-on-surface-variant">
+            <a href="televisions.html" class="hover:text-cyan-highlight">TV Collections</a>
+            <a href="offers.html" class="hover:text-cyan-highlight">Special Offers</a>
+            <a href="#series-top" class="hover:text-cyan-highlight">TV Series</a>
+            <a href="tv-service.html" class="hover:text-cyan-highlight">TV Service</a>
+            <a href="about.html" class="hover:text-cyan-highlight">About Us</a>
+            <a href="contact.html" class="hover:text-cyan-highlight">Contact</a>
+          </div>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-sm">
+          <p class="font-label text-label-lg text-on-surface">Direct Support</p>
+          <p class="font-mono text-body-sm text-on-surface-variant tabular-nums">+91 98000 00000</p>
+          <button type="button" onclick="openWhatsAppEnquiry(&#39;Footer Quick Enquiry&#39;)" class="self-start inline-flex items-center gap-xs font-label text-label-sm text-cyan-highlight hover:text-primary">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chat</span>
+            <span>Chat on WhatsApp</span>
+          </button>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto px-md lg:px-xl pt-lg mt-lg border-t border-outline-variant/40 flex flex-col sm:flex-row items-center justify-between gap-sm font-body text-body-sm text-on-surface-variant">
+        <p>© 2026 GS TV Center. All rights reserved.</p>
+        <p>Sample pricing and offers subject to showroom confirmation.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- PRODUCT DETAILS MODAL -->
+  <dialog id="tv-details-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-tv-title" class="rounded-xl bg-surface-container-high/95 backdrop-blur-xl text-on-surface border border-outline-variant p-lg lg:p-xl max-w-4xl w-full shadow-2xl backdrop:bg-scrim/80">
+    <header class="flex items-start justify-between gap-md pb-md border-b border-outline-variant/60">
+      <div class="flex flex-col gap-xs">
+        <span id="modal-tv-brand" class="font-label text-label-sm text-cyan-highlight uppercase tracking-wider">BRAND</span>
+        <h2 id="modal-tv-title" class="font-headline text-headline-md text-on-surface">Television Model</h2>
+      </div>
+      <button type="button" id="close-tv-modal" aria-label="Close product details" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:border-primary">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <div id="modal-tv-body" class="py-lg grid grid-cols-1 md:grid-cols-12 gap-lg">
+      <!-- Populated by JS -->
+    </div>
+
+    <footer class="flex flex-wrap items-center justify-between gap-sm pt-md border-t border-outline-variant/60">
+      <a href="tel:+919800000000" class="inline-flex items-center gap-xs px-lg py-sm rounded-md bg-surface-container text-on-surface border border-outline-variant font-label text-label-lg hover:border-primary">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+        <span>Call Now</span>
+      </a>
+      <button type="button" id="modal-whatsapp-btn" class="inline-flex items-center gap-xs px-lg py-sm rounded-md bg-cyan-highlight text-on-cyan-highlight font-label text-label-lg hover:bg-primary">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+        <span>WhatsApp for Best Price</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <!-- MOBILE NAV DRAWER -->
+  <dialog id="mobile-nav-drawer" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="mobile-drawer-title" class="rounded-l-xl bg-surface-container-high/95 backdrop-blur-xl text-on-surface border-l border-outline-variant p-lg w-80 max-w-full ml-auto h-full backdrop:bg-scrim/75">
+    <header class="flex items-center justify-between pb-md border-b border-outline-variant/60">
+      <h2 id="mobile-drawer-title" class="font-title text-title-lg text-on-surface">GS TV Center</h2>
+      <button type="button" id="mobile-menu-close" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container text-on-surface border border-outline-variant">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav class="py-lg flex flex-col gap-md font-label text-label-lg">
+      <a href="index.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">Home</a>
+      <a href="offers.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">Special Offers</a>
+      <a href="televisions.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">TV Collections</a>
+      <a href="#series-top" class="mobile-nav-link text-cyan-highlight">TV Series</a>
+      <a href="tv-service.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">TV Service &amp; Repair</a>
+      <a href="about.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">About Us</a>
+      <a href="contact.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">Contact</a>
+    </nav>
+  </dialog>
+
+  <script>
+    const SITE_CONFIG = {
+      businessName: "GS TV Center",
+      whatsappNumber: "919800000000"
+    };
+
+    function openWhatsAppEnquiry(subject) {
+      const msg = encodeURIComponent(`Hello ${SITE_CONFIG.businessName}, I would like to enquire about: ${subject}`);
+      window.open(`https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${msg}`, "_blank", "noopener,noreferrer");
+    }
+
+    const TV_PRODUCTS = [
+      {
+        id: "tv-32-hd",
+        brand: "GS Smart HD",
+        model: "GS-32SHD-26",
+        title: "32-Inch HD Ready Smart LED TV",
+        size: "32",
+        tech: "LED",
+        resolution: "HD Ready (1366 x 768)",
+        os: "Smart Web OS",
+        smartFeatures: "Built-in Wi-Fi, Prime Video, Netflix, YouTube",
+        hdmi: "2 HDMI Ports",
+        usb: "1 USB Port",
+        audio: "20W Surround Audio",
+        mrp: 21990,
+        sellingPrice: 15490,
+        warranty: "GS TV Center showroom warranty",
+        offer: "Free installation on selected models",
+        availability: "In Stock",
+        image: "images/tv-smart-hd.jpg"
+      },
+      {
+        id: "tv-32-android",
+        brand: "GS Smart HD",
+        model: "GS-32AND-26",
+        title: "32-Inch Android Smart TV",
+        size: "32",
+        tech: "LED",
+        resolution: "HD Ready (1366 x 768)",
+        os: "Android TV / Google TV",
+        smartFeatures: "Chromecast built-in, Google Assistant, Quick Wake",
+        hdmi: "2 HDMI Ports",
+        usb: "2 USB Ports",
+        audio: "20W Dolby Audio",
+        mrp: 19999,
+        sellingPrice: 13490,
+        warranty: "GS TV Center showroom warranty",
+        offer: "Special showroom discount",
+        availability: "In Stock",
+        image: "images/tv-smart-hd.jpg"
+      },
+      {
+        id: "tv-40-fhd",
+        brand: "GS Full HD",
+        model: "GS-40FHD-26",
+        title: "40-Inch Bezel-Less Full HD Smart TV",
+        size: "40",
+        tech: "LED",
+        resolution: "Full HD (1920 x 1080)",
+        os: "Android TV",
+        smartFeatures: "HDR10, Google Assistant, Micro Dimming",
+        hdmi: "2 HDMI Ports",
+        usb: "1 USB Port",
+        audio: "24W Dolby Audio",
+        mrp: 26990,
+        sellingPrice: 18990,
+        warranty: "GS TV Center showroom warranty",
+        offer: "Combo offer eligible",
+        availability: "In Stock",
+        image: "images/tv-full-hd.jpg"
+      },
+      {
+        id: "tv-42-fhd",
+        brand: "GS Full HD",
+        model: "GS-42GTV-26",
+        title: "42-Inch Full HD Smart Google TV",
+        size: "42",
+        tech: "LED",
+        resolution: "Full HD (1920 x 1080)",
+        os: "Google TV",
+        smartFeatures: "2K HDR, Vivid Color Engine, Screen Mirroring",
+        hdmi: "2 HDMI Ports",
+        usb: "2 USB Ports",
+        audio: "24W Home Theatre Built-in",
+        mrp: 32990,
+        sellingPrice: 23990,
+        warranty: "GS TV Center showroom warranty",
+        offer: "Free installation on selected models",
+        availability: "In Stock",
+        image: "images/tv-full-hd.jpg"
+      },
+      {
+        id: "tv-43-fhd-lg",
+        brand: "GS Full HD",
+        model: "GS-43FHD-26",
+        title: "43-Inch Full HD Smart LED TV",
+        size: "43",
+        tech: "LED",
+        resolution: "Full HD (1920 x 1080)",
+        os: "Smart Web OS",
+        smartFeatures: "Active HDR, Dynamic Color Enhancer, Home Dashboard",
+        hdmi: "2 HDMI Ports",
+        usb: "1 USB Port",
+        audio: "20W Surround Audio",
+        mrp: 38990,
+        sellingPrice: 27990,
+        warranty: "GS TV Center showroom warranty",
+        offer: "Special combo pricing",
+        availability: "In Stock",
+        image: "images/tv-full-hd.jpg"
+      },
+      {
+        id: "tv-43-4k-samsung",
+        brand: "GS 4K UHD",
+        model: "GS-43UHD-26",
+        title: "43-Inch Crystal 4K UHD Smart TV",
+        size: "43",
+        tech: "4K LED",
+        resolution: "4K UHD (3840 x 2160)",
+        os: "Google TV",
+        smartFeatures: "PureColor, 4K Upscaling, Voice Remote",
+        hdmi: "3 HDMI Ports",
+        usb: "2 USB Ports",
+        audio: "24W Dolby Audio",
+        mrp: 44900,
+        sellingPrice: 32490,
+        warranty: "GS TV Center showroom warranty",
+        offer: "Free installation on selected models",
+        availability: "In Stock",
+        image: "images/tv-4k-uhd.jpg"
+      },
+      {
+        id: "tv-50-4k-sony",
+        brand: "GS 4K UHD",
+        model: "GS-50UHD-26",
+        title: "50-Inch 4K UHD Google TV",
+        size: "50",
+        tech: "4K LED",
+        resolution: "4K UHD (3840 x 2160)",
+        os: "Google TV",
+        smartFeatures: "4K Color Engine, Live Colour, Screen Cast",
+        hdmi: "3 HDMI Ports",
+        usb: "2 USB Ports",
+        audio: "24W Surround Speaker",
+        mrp: 62900,
+        sellingPrice: 46990,
+        warranty: "GS TV Center showroom warranty",
+        offer: "Exclusive showroom offer",
+        availability: "In Stock",
+        image: "images/tv-4k-uhd.jpg"
+      },
+      {
+        id: "tv-50-qled-hisense",
+        brand: "GS Pro QLED",
+        model: "GS-50QLED-26",
+        title: "50-Inch 4K QLED Smart Google TV",
+        size: "50",
+        tech: "QLED",
+        resolution: "4K UHD (3840 x 2160)",
+        os: "Google TV",
+        smartFeatures: "Quantum Dot Color, Dolby Vision, ALLM Game Mode",
+        hdmi: "3 HDMI Ports",
+        usb: "2 USB Ports",
+        audio: "30W Dolby Atmos",
+        mrp: 52999,
+        sellingPrice: 34990,
+        warranty: "GS TV Center showroom warranty",
+        offer: "Free DTH setup on selected models",
+        availability: "In Stock",
+        image: "images/tv-qled.jpg"
+      },
+      {
+        id: "tv-55-uhd-sony",
+        brand: "GS 4K UHD",
+        model: "GS-55UHD-26",
+        title: "55-Inch 4K Ultra HD Google TV",
+        size: "55",
+        tech: "4K LED",
+        resolution: "4K UHD (3840 x 2160)",
+        os: "Google TV",
+        smartFeatures: "4K HDR10+, Motionflow, Voice Remote",
+        hdmi: "3 HDMI Ports",
+        usb: "2 USB Ports",
+        audio: "30W Surround Speaker",
+        mrp: 69900,
+        sellingPrice: 52990,
+        warranty: "GS TV Center showroom warranty",
+        offer: "Free installation on eligible offer",
+        availability: "In Stock",
+        image: "images/tv-4k-uhd.jpg"
+      },
+      {
+        id: "tv-55-qled-tcl",
+        brand: "GS Pro QLED",
+        model: "GS-55QLED-26",
+        title: "55-Inch QLED Pro 4K Google TV",
+        size: "55",
+        tech: "QLED",
+        resolution: "4K UHD (3840 x 2160)",
+        os: "Google TV",
+        smartFeatures: "120Hz Game Accelerator, HDR10+, Quantum Dot",
+        hdmi: "3 HDMI Ports",
+        usb: "2 USB Ports",
+        audio: "35W 2.1ch Sound",
+        mrp: 79990,
+        sellingPrice: 49990,
+        warranty: "GS TV Center showroom warranty",
+        offer: "Special combo offer",
+        availability: "In Stock",
+        image: "images/tv-qled.jpg"
+      },
+      {
+        id: "tv-55-oled-lg",
+        brand: "GS Cinema OLED",
+        model: "GS-55OLED-26",
+        title: "55-Inch 4K Self-Lit OLED Smart TV",
+        size: "55",
+        tech: "OLED",
+        resolution: "4K UHD (3840 x 2160)",
+        os: "Google TV",
+        smartFeatures: "Self-Lit Pixels, Dolby Vision, 120Hz Cinema Mode",
+        hdmi: "4 HDMI 2.1 Ports",
+        usb: "2 USB Ports",
+        audio: "40W AI Sound Pro",
+        mrp: 169990,
+        sellingPrice: 124990,
+        warranty: "GS TV Center showroom warranty",
+        offer: "Showroom cinema bundle",
+        availability: "In Stock",
+        image: "images/hero-cinema-tv.jpg"
+      },
+      {
+        id: "tv-58-4k-philips",
+        brand: "GS 4K UHD",
+        model: "GS-58UHD-26",
+        title: "58-Inch 4K UHD Smart Google TV",
+        size: "58",
+        tech: "4K LED",
+        resolution: "4K UHD (3840 x 2160)",
+        os: "Google TV",
+        smartFeatures: "Pixel Precise Ultra HD, Dolby Vision, HDR10+",
+        hdmi: "3 HDMI Ports",
+        usb: "2 USB Ports",
+        audio: "24W Dolby Atmos",
+        mrp: 64990,
+        sellingPrice: 44990,
+        warranty: "GS TV Center showroom warranty",
+        offer: "TV + Accessories combo eligible",
+        availability: "In Stock",
+        image: "images/tv-4k-uhd.jpg"
+      },
+      {
+        id: "tv-65-qled-samsung",
+        brand: "GS Pro QLED",
+        model: "GS-65QLED-26",
+        title: "65-Inch 4K QLED Smart TV",
+        size: "65",
+        tech: "QLED",
+        resolution: "4K UHD (3840 x 2160)",
+        os: "Google TV",
+        smartFeatures: "100% Color Volume, AirSlim Design, Dual LED",
+        hdmi: "3 HDMI Ports",
+        usb: "2 USB Ports",
+        audio: "40W Dolby Atmos",
+        mrp: 109900,
+        sellingPrice: 79990,
+        warranty: "GS TV Center warranty + extended option",
+        offer: "DTH combo benefits on selected models",
+        availability: "In Stock",
+        image: "images/tv-qled.jpg"
+      },
+      {
+        id: "tv-70-4k-acer",
+        brand: "GS 4K UHD",
+        model: "GS-70UHD-26",
+        title: "70-Inch 4K UHD Large Screen Google TV",
+        size: "70",
+        tech: "4K LED",
+        resolution: "4K UHD (3840 x 2160)",
+        os: "Google TV",
+        smartFeatures: "Dolby Vision, MEMC, Dual Band Wi-Fi",
+        hdmi: "3 HDMI Ports",
+        usb: "2 USB Ports",
+        audio: "40W High Fidelity Speakers",
+        mrp: 99990,
+        sellingPrice: 66990,
+        warranty: "GS TV Center showroom warranty",
+        offer: "Exclusive installation benefits",
+        availability: "In Stock",
+        image: "images/tv-4k-uhd.jpg"
+      },
+      {
+        id: "tv-75-qled-lg",
+        brand: "GS Pro QLED",
+        model: "GS-75QLED-26",
+        title: "75-Inch QLED 4K Smart TV",
+        size: "75",
+        tech: "QLED",
+        resolution: "4K UHD (3840 x 2160)",
+        os: "Google TV",
+        smartFeatures: "4K AI Upscaling, Filmmaker Mode, HDR10+",
+        hdmi: "3 HDMI Ports",
+        usb: "2 USB Ports",
+        audio: "40W Cinema Sound",
+        mrp: 164990,
+        sellingPrice: 119990,
+        warranty: "GS TV Center showroom warranty",
+        offer: "Showroom cinema bundle",
+        availability: "Order on Request",
+        image: "images/tv-qled.jpg"
+      },
+      {
+        id: "tv-85-cinema-haier",
+        brand: "GS Cinema OLED",
+        model: "GS-85OLED-26",
+        title: "85-Inch Flagship Home Theatre TV",
+        size: "85",
+        tech: "OLED",
+        resolution: "4K UHD (3840 x 2160)",
+        os: "Google TV",
+        smartFeatures: "120Hz Refresh, Hands-Free Voice Control, Dolby Vision IQ",
+        hdmi: "4 HDMI Ports",
+        usb: "2 USB Ports",
+        audio: "50W Theatre Soundbar Built-in",
+        mrp: 229990,
+        sellingPrice: 169990,
+        warranty: "GS TV Center showroom warranty",
+        offer: "Dedicated wall-mount installation",
+        availability: "Order on Request",
+        image: "images/hero-cinema-tv.jpg"
+      }
+    ];
+
+    const BRANDS = ["GS Smart HD", "GS Full HD", "GS 4K UHD", "GS Pro QLED", "GS Cinema OLED"];
+    let activeBrand = "all";
+
+    function renderBrands() {
+      const grid = document.getElementById("brand-grid");
+      grid.innerHTML = BRANDS.map(brand => {
+        const models = TV_PRODUCTS.filter(p => p.brand === brand);
+        const sizes = models.map(m => `${m.size}"`).join(" • ");
+        const isActive = activeBrand === brand;
+        return `
+        <button
+          type="button"
+          data-brand-card="${brand}"
+          data-component-id="card-interactive"
+          data-component-type="card"
+          data-component-variant="interactive"
+          class="rounded-lg bg-surface-container/80 backdrop-blur-md border ${
+            isActive ? "border-cyan-highlight" : "border-outline-variant"
+          } p-lg flex flex-col items-center justify-center gap-xs text-center transition-transform duration-card-hover hover:-translate-y-1 hover:border-cyan-highlight"
+        >
+          <span class="font-headline text-title-lg text-on-surface">${brand}</span>
+          <span class="font-mono text-label-sm text-on-surface-variant tabular-nums">${sizes}</span>
+          <span class="font-label text-label-sm text-primary">${models.length} Model${models.length === 1 ? "" : "s"} • View Models</span>
+        </button>
+      `;
+      }).join("");
+
+      grid.querySelectorAll("[data-brand-card]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeBrand = activeBrand === btn.dataset.brandCard ? "all" : btn.dataset.brandCard;
+          renderBrands();
+          renderProducts();
+        });
+      });
+    }
+
+    function renderProducts() {
+      const filtered = TV_PRODUCTS.filter(item => activeBrand === "all" || item.brand === activeBrand);
+
+      const countEl = document.getElementById("catalog-count");
+      const resetBtn = document.getElementById("reset-filters-btn");
+      countEl.textContent = `Showing ${filtered.length} television model${filtered.length === 1 ? "" : "s"}`;
+      resetBtn.classList.toggle("hidden", activeBrand === "all");
+
+      const grid = document.getElementById("tv-catalog-grid");
+      grid.innerHTML = filtered.map(tv => {
+        const discountPct = Math.round(((tv.mrp - tv.sellingPrice) / tv.mrp) * 100);
+        const formattedPrice = `₹${tv.sellingPrice.toLocaleString("en-IN")}*`;
+        const formattedMrp = `MRP: ₹${tv.mrp.toLocaleString("en-IN")}*`;
+        return `
+        <article
+          data-component-id="card-action"
+          data-component-type="card"
+          data-component-variant="action"
+          class="h-full rounded-lg bg-surface-container/85 backdrop-blur-md border border-outline-variant overflow-hidden flex flex-col justify-between transition-transform duration-card-hover hover:-translate-y-1 hover:border-cyan-highlight/70"
+        >
+          <div>
+            <div class="relative bg-surface-container-lowest border-b border-outline-variant/50">
+              <img src="${tv.image}" alt="${tv.brand} ${tv.title}" class="w-full aspect-video object-cover">
+              <span class="absolute top-3 left-3 px-sm py-xs rounded-full bg-surface-container-lowest border border-outline-variant font-mono text-label-sm text-primary">${tv.size}" ${tv.tech}</span>
+              <span class="absolute top-3 right-3 px-sm py-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">${tv.availability}</span>
+            </div>
+
+            <div class="p-lg flex flex-col gap-sm">
+              <div class="flex items-center justify-between gap-xs">
+                <span class="font-label text-label-sm text-primary uppercase">${tv.brand}</span>
+                <span class="font-mono text-label-sm text-on-surface-variant">${tv.model}</span>
+              </div>
+              <h2 class="font-title text-title-lg text-on-surface text-balance">${tv.title}</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">${tv.resolution} • ${tv.os}</p>
+
+              <div class="pt-xs flex flex-col gap-xs">
+                <div class="flex flex-wrap items-baseline gap-sm">
+                  <span class="font-headline text-headline-md text-cyan-highlight tabular-nums">${formattedPrice}</span>
+                  <span class="px-sm py-0.5 rounded-full bg-warning-container text-on-warning-container font-mono text-label-sm tabular-nums">${discountPct}% less than MRP</span>
+                </div>
+                <span class="font-mono text-body-sm text-on-surface-variant line-through tabular-nums">${formattedMrp}</span>
+                <span class="font-body text-body-sm text-success">${tv.offer}</span>
+              </div>
+            </div>
+          </div>
+
+          <footer class="p-lg pt-0 flex items-center gap-sm">
+            <button
+              type="button"
+              onclick="openProductModal('${tv.id}')"
+              class="flex-1 px-md py-sm rounded-md bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg hover:border-primary transition-colors duration-state-change"
+            >
+              View Details
+            </button>
+            <button
+              type="button"
+              onclick="openWhatsAppEnquiry('${tv.brand} ${tv.title} (${tv.model})')"
+              class="flex-1 px-md py-sm rounded-md bg-cyan-highlight text-on-cyan-highlight font-label text-label-lg hover:bg-primary transition-colors duration-state-change"
+            >
+              WhatsApp
+            </button>
+          </footer>
+        </article>
+      `;
+      }).join("");
+    }
+
+    function openProductModal(tvId) {
+      const tv = TV_PRODUCTS.find(p => p.id === tvId);
+      if (!tv) return;
+      const discountPct = Math.round(((tv.mrp - tv.sellingPrice) / tv.mrp) * 100);
+      const formattedPrice = `₹${tv.sellingPrice.toLocaleString("en-IN")}*`;
+      const formattedMrp = `MRP: ₹${tv.mrp.toLocaleString("en-IN")}*`;
+      const modal = document.getElementById("tv-details-modal");
+      document.getElementById("modal-tv-brand").textContent = `${tv.brand} • Model ${tv.model}`;
+      document.getElementById("modal-tv-title").textContent = tv.title;
+
+      document.getElementById("modal-tv-body").innerHTML = `
+        <div class="md:col-span-5 flex flex-col gap-md">
+          <img src="${tv.image}" alt="${tv.title}" class="w-full rounded-lg border border-outline-variant/60 aspect-video object-cover">
+          <div class="rounded-lg bg-surface-container p-md border border-primary/40 flex flex-col gap-xs">
+            <p class="font-label text-label-lg text-cyan-highlight">Your TV Purchase Benefits</p>
+            <ul class="flex flex-col gap-xs font-body text-body-sm text-on-surface-variant">
+              <li>• ${tv.warranty}</li>
+              <li>• ${tv.offer}</li>
+              <li>• Free DTH offer on selected models</li>
+              <li>• Showroom &amp; after-sales support</li>
+            </ul>
+          </div>
+        </div>
+        <div class="md:col-span-7 flex flex-col gap-md">
+          <div class="grid grid-cols-2 gap-sm font-body text-body-sm">
+            <div class="rounded-md bg-surface-container p-sm border border-outline-variant/50">
+              <span class="text-on-surface-variant block">Screen Size</span>
+              <span class="font-mono text-on-surface">${tv.size}-Inch</span>
+            </div>
+            <div class="rounded-md bg-surface-container p-sm border border-outline-variant/50">
+              <span class="text-on-surface-variant block">Display Tech</span>
+              <span class="font-mono text-on-surface">${tv.tech}</span>
+            </div>
+            <div class="rounded-md bg-surface-container p-sm border border-outline-variant/50">
+              <span class="text-on-surface-variant block">Resolution</span>
+              <span class="text-on-surface">${tv.resolution}</span>
+            </div>
+            <div class="rounded-md bg-surface-container p-sm border border-outline-variant/50">
+              <span class="text-on-surface-variant block">Operating System</span>
+              <span class="text-on-surface">${tv.os}</span>
+            </div>
+            <div class="rounded-md bg-surface-container p-sm border border-outline-variant/50">
+              <span class="text-on-surface-variant block">Connectivity</span>
+              <span class="text-on-surface">${tv.hdmi}, ${tv.usb}</span>
+            </div>
+            <div class="rounded-md bg-surface-container p-sm border border-outline-variant/50">
+              <span class="text-on-surface-variant block">Audio</span>
+              <span class="text-on-surface">${tv.audio}</span>
+            </div>
+          </div>
+          <div class="rounded-md bg-surface-container p-md border border-outline-variant/50">
+            <span class="font-label text-label-sm text-primary uppercase block mb-xs">Smart Features</span>
+            <p class="font-body text-body-md text-on-surface">${tv.smartFeatures}</p>
+          </div>
+          <div class="flex flex-wrap items-baseline justify-between gap-md pt-xs">
+            <div class="flex flex-col gap-xs">
+              <div class="flex items-center gap-sm">
+                <span class="font-headline text-headline-md text-cyan-highlight tabular-nums">${formattedPrice}</span>
+                <span class="px-sm py-0.5 rounded-full bg-warning-container text-on-warning-container font-mono text-label-sm tabular-nums">${discountPct}% less than MRP</span>
+              </div>
+              <span class="font-mono text-body-sm text-on-surface-variant line-through tabular-nums">${formattedMrp}</span>
+            </div>
+            <span class="px-md py-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">${tv.availability}</span>
+          </div>
+        </div>
+      `;
+
+      document.getElementById("modal-whatsapp-btn").onclick = () => {
+        openWhatsAppEnquiry(`${tv.brand} ${tv.title} (${tv.model}) - Best Price Request`);
+      };
+      modal.showModal();
+    }
+
+    document.getElementById("reset-filters-btn").addEventListener("click", () => {
+      activeBrand = "all";
+      renderBrands();
+      renderProducts();
+    });
+
+    document.getElementById("close-tv-modal").addEventListener("click", () => {
+      document.getElementById("tv-details-modal").close();
+    });
+
+    const mobileDrawer = document.getElementById("mobile-nav-drawer");
+    document.getElementById("mobile-menu-open").addEventListener("click", () => mobileDrawer.showModal());
+    document.getElementById("mobile-menu-close").addEventListener("click", () => mobileDrawer.close());
+    document.querySelectorAll(".mobile-nav-link").forEach(link => {
+      link.addEventListener("click", () => mobileDrawer.close());
+    });
+
+    const params = new URLSearchParams(window.location.search);
+    const requestedSeries = params.get("series");
+    if (requestedSeries && BRANDS.includes(requestedSeries)) {
+      activeBrand = requestedSeries;
+    }
+
+    renderBrands();
+    renderProducts();
+  </script>
+
+
+</body></html>

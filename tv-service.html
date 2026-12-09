@@ -1,0 +1,490 @@
+﻿<!-- GS TV Center — TV Service and Repair -->
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TV Service &amp; Repair — GS TV Center</title>
+  <meta name="description" content="Multi-brand LED, LCD, Smart, Android &amp; 4K TV repair, backlight &amp; motherboard diagnostics, and wall-mounting installation support at GS TV Center.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#005770',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#007190',
+        'on-primary-container': '#CAEDFF',
+        'secondary': '#545E78',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#D5DFFE',
+        'on-secondary-container': '#58627C',
+        'tertiary': '#005487',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#006DAD',
+        'on-tertiary-container': '#DAEAFF',
+        'cyan-highlight': '#006875',
+        'on-cyan-highlight': '#FFFFFF',
+        'cyan-highlight-container': '#9CF0FF',
+        'on-cyan-highlight-container': '#001F24',
+        'background': '#FAF8FF',
+        'on-background': '#151B2B',
+        'surface': '#FAF8FF',
+        'surface-dim': '#D4D9EF',
+        'surface-bright': '#FAF8FF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F2F3FF',
+        'surface-container': '#EAEDFF',
+        'surface-container-high': '#E2E7FD',
+        'surface-container-highest': '#DDE2F8',
+        'on-surface': '#151B2B',
+        'surface-variant': '#DAE4EA',
+        'on-surface-variant': '#3F484D',
+        'outline': '#6F787E',
+        'outline-variant': '#BEC8CE',
+        'inverse-surface': '#2A3040',
+        'inverse-on-surface': '#EEF0FF',
+        'inverse-primary': '#80D1F3',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'warning': '#855300',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDDB8',
+        'on-warning-container': '#2A1700',
+        'success': '#006C49',
+        'on-success': '#FFFFFF',
+        'success-container': '#6FFBBE',
+        'on-success-container': '#002113',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        'section': '80px',
+      },
+      fontFamily: {
+        'display': ['"Exo 2"', 'sans-serif'],
+        'headline': ['"Exo 2"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '240ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-cyan-highlight selection:text-on-cyan-highlight">
+  <div class="min-h-[1024px] flex flex-col bg-surface-container-lowest" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Glassmorphic Navigation (Shell Parity) -->
+    <header class="sticky top-0 z-40 w-full bg-surface/85 backdrop-blur-xl border-b border-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-md lg:px-xl h-20 flex items-center justify-between gap-md">
+        <a href="index.html" class="flex items-center gap-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-highlight rounded-md">
+          <div class="w-10 h-10 rounded-md bg-tertiary-container/30 border border-primary/40 flex items-center justify-center text-cyan-highlight">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">tv</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-on-surface leading-tight" data-design-text-token="title-lg">GS TV Center</span>
+            <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">Sales &amp; Service Showroom</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-lg">
+          <a href="index.html" class="font-label text-label-lg text-on-surface-variant hover:text-cyan-highlight transition-colors duration-state-change">Home</a>
+          <a href="offers.html" class="font-label text-label-lg text-on-surface-variant hover:text-cyan-highlight transition-colors duration-state-change">Offers</a>
+          <a href="televisions.html" class="font-label text-label-lg text-on-surface-variant hover:text-cyan-highlight transition-colors duration-state-change">Televisions</a>
+          <a href="tv-series.html" class="font-label text-label-lg text-on-surface-variant hover:text-cyan-highlight transition-colors duration-state-change">TV Series</a>
+          <a href="#service-top" aria-current="page" class="font-label text-label-lg text-cyan-highlight transition-colors duration-state-change">TV Service</a>
+          <a href="about.html" class="font-label text-label-lg text-on-surface-variant hover:text-cyan-highlight transition-colors duration-state-change">About</a>
+          <a href="contact.html" class="font-label text-label-lg text-on-surface-variant hover:text-cyan-highlight transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-sm">
+          <a href="contact.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-sm px-md py-sm rounded-md bg-cyan-highlight text-on-cyan-highlight font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-primary hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-highlight">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Get Best Price</span>
+          </a>
+          <button type="button" id="mobile-menu-open" aria-label="Open navigation menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high text-on-surface border border-outline-variant hover:border-primary">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="service-top" class="flex-1">
+
+      <!-- Service Hero Banner -->
+      <section class="bg-surface py-xl lg:py-2xl border-b border-outline-variant/40">
+        <div class="max-w-7xl mx-auto px-md lg:px-xl grid grid-cols-1 lg:grid-cols-12 gap-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-md">
+            <nav aria-label="Breadcrumb" class="flex items-center gap-xs font-label text-label-sm text-on-surface-variant">
+              <a href="index.html" class="hover:text-cyan-highlight">Home</a>
+              <span aria-hidden="true">/</span>
+              <span class="text-cyan-highlight">TV Service &amp; Repair</span>
+            </nav>
+
+            <h1 class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+              Expert TV Repair &amp; Service – All Major Brands
+            </h1>
+
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+              Reliable independent multi-brand television diagnostics, repair, and wall-mounting installation support. From no-picture issues to Smart TV software troubleshooting, our technicians help restore your viewing experience cleanly.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-md pt-xs">
+              <a href="#book-service" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm px-lg py-md rounded-md bg-cyan-highlight text-on-cyan-highlight font-label text-label-lg hover:bg-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">build</span>
+                <span data-design-text-token="label-lg">Book TV Service</span>
+              </a>
+              <button type="button" onclick="openWhatsAppEnquiry(&#39;TV Service Desk Enquiry&#39;)" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm px-lg py-md rounded-md bg-surface-container-high/80 backdrop-blur-md text-on-surface border border-outline-variant font-label text-label-lg hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">WhatsApp Service Desk</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-md">
+            <div class="rounded-xl overflow-hidden border border-outline-variant/70 bg-surface-container">
+              <img src="images/tv-repair-workbench.jpg" alt="Television diagnostic and component repair workbench at GS TV Center" class="w-full h-56 object-cover">
+            </div>
+            <div class="rounded-xl overflow-hidden border border-outline-variant/70 bg-surface-container">
+              <img src="images/tv-wall-mount.jpg" alt="Professional wall-mounting TV installation service" class="w-full h-44 object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12 Core Service Capabilities -->
+      <section class="py-2xl bg-surface-container-lowest border-b border-outline-variant/40">
+        <div class="max-w-7xl mx-auto px-md lg:px-xl flex flex-col gap-xl">
+          <div class="flex flex-col gap-sm max-w-2xl">
+            <span class="font-label text-label-sm text-cyan-highlight uppercase tracking-wider" data-design-text-token="label-sm">What We Repair &amp; Install</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Complete Television Service Capabilities
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Select any issue below to pre-fill your service request form, or describe your television symptom directly.
+            </p>
+          </div>
+
+          <div id="service-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-md items-stretch">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Supported Brands & 3-Step Process -->
+      <section class="py-2xl bg-surface border-b border-outline-variant/40">
+        <div class="max-w-7xl mx-auto px-md lg:px-xl grid grid-cols-1 lg:grid-cols-12 gap-xl">
+          <!-- Supported Brands -->
+          <div class="lg:col-span-6 flex flex-col gap-md">
+            <span class="font-label text-label-sm text-cyan-highlight uppercase tracking-wider" data-design-text-token="label-sm">Multi-Brand Support</span>
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Brands We Service</h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Independent repair and installation support for major television brands (non-manufacturer-authorized multi-brand service center).
+            </p>
+            <div class="flex flex-wrap gap-sm pt-xs">
+              <span class="px-md py-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-lg text-on-surface">Samsung</span>
+              <span class="px-md py-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-lg text-on-surface">LG</span>
+              <span class="px-md py-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-lg text-on-surface">Sony</span>
+              <span class="px-md py-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-lg text-on-surface">Xiaomi</span>
+              <span class="px-md py-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-lg text-on-surface">TCL</span>
+              <span class="px-md py-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-lg text-on-surface">Hisense</span>
+              <span class="px-md py-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-lg text-on-surface">Panasonic</span>
+              <span class="px-md py-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-lg text-on-surface">Philips</span>
+              <span class="px-md py-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-lg text-on-surface">Acer</span>
+              <span class="px-md py-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-lg text-on-surface">Haier</span>
+              <span class="px-md py-xs rounded-full bg-surface-container border border-outline-variant font-label text-label-lg text-primary">&amp; More Brands</span>
+            </div>
+          </div>
+
+          <!-- 3-Step Service Process -->
+          <div class="lg:col-span-6 flex flex-col gap-md">
+            <span class="font-label text-label-sm text-cyan-highlight uppercase tracking-wider" data-design-text-token="label-sm">Simple Booking</span>
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">How Our TV Service Works</h2>
+            <div class="flex flex-col gap-sm">
+              <div class="rounded-lg bg-surface-container/80 border border-outline-variant p-md flex items-start gap-md">
+                <span class="material-symbols-outlined text-cyan-highlight text-[24px] mt-0.5" aria-hidden="true">edit_note</span>
+                <div>
+                  <p class="font-title text-title-md text-on-surface">Share TV Brand, Size &amp; Symptom</p>
+                  <p class="font-body text-body-sm text-on-surface-variant">Submit the quick service form below or message us on WhatsApp.</p>
+                </div>
+              </div>
+              <div class="rounded-lg bg-surface-container/80 border border-outline-variant p-md flex items-start gap-md">
+                <span class="material-symbols-outlined text-cyan-highlight text-[24px] mt-0.5" aria-hidden="true">troubleshoot</span>
+                <div>
+                  <p class="font-title text-title-md text-on-surface">Diagnostic Inspection &amp; Estimate</p>
+                  <p class="font-body text-body-sm text-on-surface-variant">Our technician inspects the display, power board, or backlight and shares clear options.</p>
+                </div>
+              </div>
+              <div class="rounded-lg bg-surface-container/80 border border-outline-variant p-md flex items-start gap-md">
+                <span class="material-symbols-outlined text-cyan-highlight text-[24px] mt-0.5" aria-hidden="true">task_alt</span>
+                <div>
+                  <p class="font-title text-title-md text-on-surface">Repair or Wall-Mount Completion</p>
+                  <p class="font-body text-body-sm text-on-surface-variant">Tested for picture, audio, HDMI connectivity, and stable mounting before handover.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Book TV Service Form -->
+      <section id="book-service" class="py-2xl bg-surface-container-lowest border-b border-outline-variant/40">
+        <div class="max-w-4xl mx-auto px-md lg:px-xl">
+          <div class="rounded-xl bg-surface-container/90 backdrop-blur-md border border-primary/40 p-xl flex flex-col gap-lg">
+            <div class="flex flex-col gap-xs">
+              <span class="font-label text-label-sm text-cyan-highlight uppercase tracking-wider" data-design-text-token="label-sm">Service Enquiry</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Book TV Service</h2>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Fill in your television details below to send a direct service request to GS TV Center via WhatsApp.
+              </p>
+            </div>
+
+            <form id="service-enquiry-form" class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs">
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Customer Name</span>
+                <input type="text" name="customerName" required placeholder="Your full name" class="w-full rounded-md bg-surface-container-lowest border border-outline-variant px-md py-sm text-on-surface placeholder:text-outline font-body text-body-md focus:border-cyan-highlight focus:ring-1 focus:ring-cyan-highlight">
+              </label>
+
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-xs">
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Mobile Number</span>
+                <div class="relative flex items-center">
+                  <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-on-surface-variant text-[18px]">call</span>
+                  <input type="tel" name="mobile" required inputmode="numeric" placeholder="+91 98XXX XXXXX" class="w-full rounded-md bg-surface-container-lowest border border-outline-variant pl-9 pr-md py-sm text-on-surface placeholder:text-outline font-body text-body-md focus:border-cyan-highlight focus:ring-1 focus:ring-cyan-highlight">
+                </div>
+              </label>
+
+              <label class="flex flex-col gap-xs">
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">TV Brand</span>
+                <input type="text" name="tvBrand" required placeholder="e.g. Samsung, LG, Sony, TCL" class="w-full rounded-md bg-surface-container-lowest border border-outline-variant px-md py-sm text-on-surface placeholder:text-outline font-body text-body-md focus:border-cyan-highlight focus:ring-1 focus:ring-cyan-highlight">
+              </label>
+
+              <label class="flex flex-col gap-xs">
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">TV Size</span>
+                <input type="text" name="tvSize" required placeholder="e.g. 32&#34;, 43&#34;, 55&#34;, 65&#34;" class="w-full rounded-md bg-surface-container-lowest border border-outline-variant px-md py-sm text-on-surface placeholder:text-outline font-body text-body-md focus:border-cyan-highlight focus:ring-1 focus:ring-cyan-highlight">
+              </label>
+
+              <label class="flex flex-col gap-xs sm:col-span-2">
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Problem Description</span>
+                <textarea id="problem-field" name="problem" rows="3" required placeholder="Describe the issue (e.g. no picture, backlight dim, HDMI port issue, wall mounting needed)" class="w-full rounded-md bg-surface-container-lowest border border-outline-variant px-md py-sm text-on-surface placeholder:text-outline font-body text-body-md focus:border-cyan-highlight focus:ring-1 focus:ring-cyan-highlight"></textarea>
+              </label>
+
+              <label class="flex flex-col gap-xs sm:col-span-2">
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Location</span>
+                <input type="text" name="location" required placeholder="Area / neighborhood / landmark" class="w-full rounded-md bg-surface-container-lowest border border-outline-variant px-md py-sm text-on-surface placeholder:text-outline font-body text-body-md focus:border-cyan-highlight focus:ring-1 focus:ring-cyan-highlight">
+              </label>
+
+              <div class="sm:col-span-2 flex flex-wrap items-center gap-md pt-xs">
+                <button type="submit" class="flex-1 min-w-[220px] inline-flex items-center justify-center gap-sm px-lg py-md rounded-md bg-cyan-highlight text-on-cyan-highlight font-label text-label-lg hover:bg-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg">Send Service Request on WhatsApp</span>
+                </button>
+                <a href="tel:+919800000000" class="inline-flex items-center justify-center gap-xs px-lg py-md rounded-md bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-lg hover:border-primary">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+                  <span>Call Service Desk</span>
+                </a>
+              </div>
+              <p id="service-form-feedback" class="sm:col-span-2 font-body text-body-sm text-success hidden" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer class="bg-surface-container-lowest/95 backdrop-blur-xl border-t border-outline-variant/60 py-xl">
+      <div class="max-w-7xl mx-auto px-md lg:px-xl grid grid-cols-1 md:grid-cols-12 gap-xl">
+        <div class="md:col-span-5 flex flex-col gap-sm">
+          <div class="flex items-center gap-sm">
+            <span class="material-symbols-outlined text-cyan-highlight text-[24px]" aria-hidden="true">tv</span>
+            <span class="font-headline text-title-lg text-on-surface">GS TV Center</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant max-w-sm">
+            Premium television sales, exclusive showroom offers, and multi-brand TV repair and installation support.
+          </p>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-sm">
+          <p class="font-label text-label-lg text-on-surface">Quick Navigation</p>
+          <div class="grid grid-cols-2 gap-xs font-body text-body-sm text-on-surface-variant">
+            <a href="televisions.html" class="hover:text-cyan-highlight">TV Collections</a>
+            <a href="offers.html" class="hover:text-cyan-highlight">Special Offers</a>
+            <a href="tv-series.html" class="hover:text-cyan-highlight">TV Series</a>
+            <a href="#service-top" class="hover:text-cyan-highlight">TV Service</a>
+            <a href="about.html" class="hover:text-cyan-highlight">About Us</a>
+            <a href="contact.html" class="hover:text-cyan-highlight">Contact</a>
+          </div>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-sm">
+          <p class="font-label text-label-lg text-on-surface">Direct Support</p>
+          <p class="font-mono text-body-sm text-on-surface-variant tabular-nums">+91 98000 00000</p>
+          <button type="button" onclick="openWhatsAppEnquiry(&#39;Footer Quick Enquiry&#39;)" class="self-start inline-flex items-center gap-xs font-label text-label-sm text-cyan-highlight hover:text-primary">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chat</span>
+            <span>Chat on WhatsApp</span>
+          </button>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto px-md lg:px-xl pt-lg mt-lg border-t border-outline-variant/40 flex flex-col sm:flex-row items-center justify-between gap-sm font-body text-body-sm text-on-surface-variant">
+        <p>© 2026 GS TV Center. All rights reserved.</p>
+        <p>Sample pricing and offers subject to showroom confirmation.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- MOBILE NAV DRAWER -->
+  <dialog id="mobile-nav-drawer" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="mobile-drawer-title" class="rounded-l-xl bg-surface-container-high/95 backdrop-blur-xl text-on-surface border-l border-outline-variant p-lg w-80 max-w-full ml-auto h-full backdrop:bg-scrim/75">
+    <header class="flex items-center justify-between pb-md border-b border-outline-variant/60">
+      <h2 id="mobile-drawer-title" class="font-title text-title-lg text-on-surface">GS TV Center</h2>
+      <button type="button" id="mobile-menu-close" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container text-on-surface border border-outline-variant">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav class="py-lg flex flex-col gap-md font-label text-label-lg">
+      <a href="index.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">Home</a>
+      <a href="offers.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">Special Offers</a>
+      <a href="televisions.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">TV Collections</a>
+      <a href="tv-series.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">TV Series</a>
+      <a href="#service-top" class="mobile-nav-link text-cyan-highlight">TV Service &amp; Repair</a>
+      <a href="about.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">About Us</a>
+      <a href="contact.html" class="mobile-nav-link text-on-surface hover:text-cyan-highlight">Contact</a>
+    </nav>
+  </dialog>
+
+  <script>
+    const SITE_CONFIG = {
+      businessName: "GS TV Center",
+      whatsappNumber: "919800000000"
+    };
+
+    function openWhatsAppEnquiry(subject) {
+      const msg = encodeURIComponent(`Hello ${SITE_CONFIG.businessName}, I would like to enquire about: ${subject}`);
+      window.open(`https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${msg}`, "_blank", "noopener,noreferrer");
+    }
+
+    const SERVICES = [
+      { title: "LED TV Repair", icon: "tv_gen", desc: "Panel, power, and picture troubleshooting for all LED TV sizes." },
+      { title: "LCD TV Repair", icon: "desktop_windows", desc: "Display, inverter, and mainboard repair for LCD televisions." },
+      { title: "Smart TV Repair", icon: "smart_display", desc: "Wi-Fi, app loading, and Smart OS diagnostics across brands." },
+      { title: "Android TV Repair", icon: "android", desc: "Boot-loop, firmware, and Android TV hardware repair support." },
+      { title: "Display Problems", icon: "monitor", desc: "Lines on screen, dim display, flicker, and color distortion checks." },
+      { title: "No Picture / No Sound", icon: "volume_off", desc: "Audio output, speaker, and video signal path diagnostics." },
+      { title: "Power Problems", icon: "power", desc: "TV not turning on, standby blink codes, and power supply repair." },
+      { title: "Motherboard Issues", icon: "memory", desc: "Main logic board diagnostics and component-level servicing." },
+      { title: "Backlight Repair", icon: "wb_sunny", desc: "LED backlight strip replacement for dark or shadowed screens." },
+      { title: "Software & Update Issues", icon: "system_update", desc: "OS updates, factory reset recovery, and streaming app fixes." },
+      { title: "HDMI & Connectivity Issues", icon: "settings_input_hdmi", desc: "HDMI port, ARC, USB, and Bluetooth pairing troubleshooting." },
+      { title: "TV Installation & Wall Mounting", icon: "handyman", desc: "Precision wall-mount bracket setup and DTH/HDMI cable routing." }
+    ];
+
+    const grid = document.getElementById("service-cards-grid");
+    grid.innerHTML = SERVICES.map(svc => `
+      <button
+        type="button"
+        data-service-title="${svc.title}"
+        data-component-id="card-interactive-2"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="h-full text-left rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline-variant p-lg flex flex-col gap-sm transition-transform duration-card-hover hover:-translate-y-1 hover:border-cyan-highlight focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-highlight"
+      >
+        <div class="flex items-center gap-sm">
+          <span class="material-symbols-outlined text-cyan-highlight text-[24px]" aria-hidden="true">${svc.icon}</span>
+          <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">${svc.title}</h3>
+        </div>
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">${svc.desc}</p>
+      </button>
+    `).join("");
+
+    grid.querySelectorAll("[data-service-title]").forEach(card => {
+      card.addEventListener("click", () => {
+        const problemField = document.getElementById("problem-field");
+        problemField.value = `${card.dataset.serviceTitle} — `;
+        document.getElementById("book-service").scrollIntoView({ behavior: "smooth" });
+        problemField.focus();
+      });
+    });
+
+    document.getElementById("service-enquiry-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const summary = `TV Service Request - Name: ${fd.get("customerName")}, Mobile: ${fd.get("mobile")}, Brand: ${fd.get("tvBrand")}, Size: ${fd.get("tvSize")}, Issue: ${fd.get("problem")}, Location: ${fd.get("location")}`;
+      const feedback = document.getElementById("service-form-feedback");
+      feedback.textContent = "Service details prepared. Opening WhatsApp service enquiry...";
+      feedback.classList.remove("hidden");
+      openWhatsAppEnquiry(summary);
+    });
+
+    const mobileDrawer = document.getElementById("mobile-nav-drawer");
+    document.getElementById("mobile-menu-open").addEventListener("click", () => mobileDrawer.showModal());
+    document.getElementById("mobile-menu-close").addEventListener("click", () => mobileDrawer.close());
+    document.querySelectorAll(".mobile-nav-link").forEach(link => {
+      link.addEventListener("click", () => mobileDrawer.close());
+    });
+  </script>
+
+
+</body></html>
